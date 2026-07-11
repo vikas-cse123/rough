@@ -1,0 +1,54 @@
+{
+  "id": "1911c718-b19d-4621-b2e8-36a974d49286",
+  "event": "message.received",
+  "occurred_at": "2026-07-05T14:35:05.790Z",
+  "account_id": "c3bf3ba7-de01-4c9c-a0a8-f6dcba265ff2",
+  "data": {
+    "conversation_id": "e7ad8497-0069-4ba1-8ce6-abd2ceaa74d8",
+    "contact_id": "5fbc196e-9ee0-4f76-8350-e729a75a7311",
+    "whatsapp_message_id": "wamid.HBgMOTE4NzM3MDY0NDUzFQIAEhggQTUyRjY5QkQ3NTk1Q0VGQUU2OTcxQUUxNENCRkIzMEMA",
+    "content_type": "text",
+    "text": "Gs",
+    "raw_payload": {
+      "object": "whatsapp_business_account",
+      "entry": [
+        {
+          "id": "918987571212544",
+          "changes": [
+            {
+              "value": {
+                "messaging_product": "whatsapp",
+                "metadata": {
+                  "display_phone_number": "917460939319",
+                  "phone_number_id": "1248715574983082"
+                },
+                "contacts": [
+                  {
+                    "profile": {
+                      "name": "Interscale Marketing"
+                    },
+                    "wa_id": "918737064453",
+                    "user_id": "IN.1268157678517671"
+                  }
+                ],
+                "messages": [
+                  {
+                    "from": "918737064453",
+                    "from_user_id": "IN.1268157678517671",
+                    "id": "wamid.HBgMOTE4NzM3MDY0NDUzFQIAEhggQTUyRjY5QkQ3NTk1Q0VGQUU2OTcxQUUxNENCRkIzMEMA",
+                    "timestamp": "1783193537",
+                    "text": {
+                      "body": "Gs"
+                    },
+                    "type": "text"
+                  }
+                ]
+              },
+              "field": "messages"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

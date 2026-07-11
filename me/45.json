@@ -1,0 +1,48 @@
+{
+  "object": "whatsapp_business_account",
+  "entry": [
+    {
+      "id": "1332147361792917",
+      "changes": [
+        {
+          "value": {
+            "messaging_product": "whatsapp",
+            "metadata": {
+              "display_phone_number": "917460939319",
+              "phone_number_id": "1227817583742974"
+            },
+            "contacts": [
+              {
+                "wa_id": "918052282785",
+                "user_id": "IN.2084778412457374"
+              }
+            ],
+            "statuses": [
+              {
+                "id": "wamid.HBgMOTE4MDUyMjgyNzg1FQIAERgSRkY0OTJFRjQ3NjEzNDJFRTI3AA==",
+                "status": "sent",
+                "timestamp": "1783424026",
+                "recipient_id": "918052282785",
+                "recipient_user_id": "IN.2084778412457374",
+                "conversation": {
+                  "id": "6b74715e2cad368ec09e0b02e358d328",
+                  "expiration_timestamp": "1783683180",
+                  "origin": {
+                    "type": "referral_conversion"
+                  }
+                },
+                "pricing": {
+                  "billable": false,
+                  "pricing_model": "PMP",
+                  "category": "referral_conversion",
+                  "type": "free_entry_point"
+                }
+              }
+            ]
+          },
+          "field": "messages"
+        }
+      ]
+    }
+  ]
+}

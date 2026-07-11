@@ -1,0 +1,48 @@
+{
+  "object": "whatsapp_business_account",
+  "entry": [
+    {
+      "id": "918987571212544",
+      "changes": [
+        {
+          "value": {
+            "messaging_product": "whatsapp",
+            "metadata": {
+              "display_phone_number": "917460939319",
+              "phone_number_id": "1248715574983082"
+            },
+            "contacts": [
+              {
+                "wa_id": "916364922194",
+                "user_id": "IN.1028521969876411"
+              }
+            ],
+            "messages": [
+              {
+                "from": "916364922194",
+                "from_user_id": "IN.1028521969876411",
+                "id": "wamid.HBgMOTE2MzY0OTIyMTk0FQIAEhgSNzNEM0M3NjcxMEZGNzQ2RTk5AA==",
+                "timestamp": "1783261785",
+                "errors": [
+                  {
+                    "code": 131051,
+                    "title": "Message type unknown",
+                    "message": "Message type unknown",
+                    "error_data": {
+                      "details": "Message type is currently not supported."
+                    }
+                  }
+                ],
+                "type": "unsupported",
+                "unsupported": {
+                  "type": "unknown"
+                }
+              }
+            ]
+          },
+          "field": "messages"
+        }
+      ]
+    }
+  ]
+}

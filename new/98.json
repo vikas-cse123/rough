@@ -1,0 +1,11 @@
+{
+  "id": "0c8a6b4e-ef09-4a51-bc1b-d2831cc40011",
+  "event": "message.status_updated",
+  "occurred_at": "2026-07-05T14:50:13.300Z",
+  "account_id": "c3bf3ba7-de01-4c9c-a0a8-f6dcba265ff2",
+  "data": {
+    "whatsapp_message_id": "wamid.HBgMOTE4NzM3MDY0NDUzFQIAERgSOEI1MzdDRTE5Q0ZBQUU5N0VCAA==",
+    "conversation_id": "e7ad8497-0069-4ba1-8ce6-abd2ceaa74d8",
+    "status": "delivered"
+  }
+}

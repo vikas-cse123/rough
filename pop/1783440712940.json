@@ -1,0 +1,62 @@
+{
+  "id": "70e6e0a8-2c30-47db-8c3d-1a4c7a92769f",
+  "event": "message.received",
+  "occurred_at": "2026-07-07T16:11:52.959Z",
+  "account_id": "c3bf3ba7-de01-4c9c-a0a8-f6dcba265ff2",
+  "data": {
+    "conversation_id": "a6ad14b1-3d02-4cac-95d3-5a28e6a5e006",
+    "contact_id": "ce07eadc-34e8-42b4-acec-ab0a3e228ee0",
+    "whatsapp_message_id": "wamid.HBgMOTE3MDY4Mjc3NzQ1FQIAEhggQUMyRjU1Q0VCRUE0NzMzMzg3QTU0NThEMzZCNTY0MTkA",
+    "content_type": "interactive",
+    "text": "Immediately",
+    "raw_payload": {
+      "object": "whatsapp_business_account",
+      "entry": [
+        {
+          "id": "1332147361792917",
+          "changes": [
+            {
+              "value": {
+                "messaging_product": "whatsapp",
+                "metadata": {
+                  "display_phone_number": "917460939319",
+                  "phone_number_id": "1227817583742974"
+                },
+                "contacts": [
+                  {
+                    "profile": {
+                      "name": "Ajeet Yaduvanshi"
+                    },
+                    "wa_id": "917068277745",
+                    "user_id": "IN.3185450034989743"
+                  }
+                ],
+                "messages": [
+                  {
+                    "context": {
+                      "from": "917460939319",
+                      "id": "wamid.HBgMOTE3MDY4Mjc3NzQ1FQIAERgSOEI4NEIyRTQ1NkI0MEZDNTMxAA=="
+                    },
+                    "from": "917068277745",
+                    "from_user_id": "IN.3185450034989743",
+                    "id": "wamid.HBgMOTE3MDY4Mjc3NzQ1FQIAEhggQUMyRjU1Q0VCRUE0NzMzMzg3QTU0NThEMzZCNTY0MTkA",
+                    "timestamp": "1783440706",
+                    "type": "interactive",
+                    "interactive": {
+                      "type": "button_reply",
+                      "button_reply": {
+                        "id": "yes",
+                        "title": "Immediately"
+                      }
+                    }
+                  }
+                ]
+              },
+              "field": "messages"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "57d974af-5cc7-497c-87e0-ff263a001845",
+  "event": "message.received",
+  "occurred_at": "2026-07-07T16:01:34.746Z",
+  "account_id": "c3bf3ba7-de01-4c9c-a0a8-f6dcba265ff2",
+  "data": {
+    "conversation_id": "20210d8e-e1a0-4e13-a37e-71393d39bd8c",
+    "contact_id": "5fda48f1-cba2-44b9-9030-b612e5658949",
+    "whatsapp_message_id": "wamid.HBgMOTE5MTk4MDgwODY0FQIAEhgUM0E4RTI1MTA3OTkyNjc1REE3QzcA",
+    "content_type": "text",
+    "text": "https://nitinportfollio.netlify.app/",
+    "raw_payload": {
+      "object": "whatsapp_business_account",
+      "entry": [
+        {
+          "id": "1332147361792917",
+          "changes": [
+            {
+              "value": {
+                "messaging_product": "whatsapp",
+                "metadata": {
+                  "display_phone_number": "917460939319",
+                  "phone_number_id": "1227817583742974"
+                },
+                "contacts": [
+                  {
+                    "profile": {
+                      "name": "Nitin Rai"
+                    },
+                    "wa_id": "919198080864",
+                    "user_id": "IN.998924883032154"
+                  }
+                ],
+                "messages": [
+                  {
+                    "from": "919198080864",
+                    "from_user_id": "IN.998924883032154",
+                    "id": "wamid.HBgMOTE5MTk4MDgwODY0FQIAEhgUM0E4RTI1MTA3OTkyNjc1REE3QzcA",
+                    "timestamp": "1783440090",
+                    "text": {
+                      "body": "https://nitinportfollio.netlify.app/"
+                    },
+                    "type": "text"
+                  }
+                ]
+              },
+              "field": "messages"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "79c336e0-3f11-4c94-afbb-abaf64db1372",
+  "event": "message.received",
+  "occurred_at": "2026-07-07T16:04:09.088Z",
+  "account_id": "c3bf3ba7-de01-4c9c-a0a8-f6dcba265ff2",
+  "data": {
+    "conversation_id": "20210d8e-e1a0-4e13-a37e-71393d39bd8c",
+    "contact_id": "5fda48f1-cba2-44b9-9030-b612e5658949",
+    "whatsapp_message_id": "wamid.HBgMOTE5MTk4MDgwODY0FQIAEhgUM0EwRTg0RjU1NDA1QjFDMUFDN0UA",
+    "content_type": "image",
+    "text": null,
+    "raw_payload": {
+      "object": "whatsapp_business_account",
+      "entry": [
+        {
+          "id": "1332147361792917",
+          "changes": [
+            {
+              "value": {
+                "messaging_product": "whatsapp",
+                "metadata": {
+                  "display_phone_number": "917460939319",
+                  "phone_number_id": "1227817583742974"
+                },
+                "contacts": [
+                  {
+                    "profile": {
+                      "name": "Nitin Rai"
+                    },
+                    "wa_id": "919198080864",
+                    "user_id": "IN.998924883032154"
+                  }
+                ],
+                "messages": [
+                  {
+                    "from": "919198080864",
+                    "from_user_id": "IN.998924883032154",
+                    "id": "wamid.HBgMOTE5MTk4MDgwODY0FQIAEhgUM0EwRTg0RjU1NDA1QjFDMUFDN0UA",
+                    "timestamp": "1783440242",
+                    "type": "image",
+                    "image": {
+                      "mime_type": "image/jpeg",
+                      "sha256": "iJp73Bu+x/6aUYC6sDTCrVgqmiERY+EjiBKCcVHbtFE=",
+                      "id": "1042890608297389",
+                      "url": "https://lookaside.fbsbx.com/whatsapp_business/attachments/?mid=1042890608297389&source=webhook&ext=1783440544&hash=ATzvb8aQe2hjf9FczZHvsW9hTizDVfawCfjL3uHaUR5Y3g"
+                    }
+                  }
+                ]
+              },
+              "field": "messages"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

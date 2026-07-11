@@ -1,0 +1,54 @@
+{
+  "id": "c386eb5a-4e70-4c68-bb3e-d7d83f60c876",
+  "event": "message.received",
+  "occurred_at": "2026-07-07T16:14:38.601Z",
+  "account_id": "c3bf3ba7-de01-4c9c-a0a8-f6dcba265ff2",
+  "data": {
+    "conversation_id": "fd232e01-39e5-4efa-8a7d-f5e52b9f79f9",
+    "contact_id": "07da9c4b-c985-493f-886f-ce00b984ccba",
+    "whatsapp_message_id": "wamid.HBgMOTE5MTI5MDM0NDU1FQIAEhggQUMwMzAyNDJGRURCMTU4NUFFMzVCRjlGRUIxQjg4NjIA",
+    "content_type": "text",
+    "text": "Hi",
+    "raw_payload": {
+      "object": "whatsapp_business_account",
+      "entry": [
+        {
+          "id": "1332147361792917",
+          "changes": [
+            {
+              "value": {
+                "messaging_product": "whatsapp",
+                "metadata": {
+                  "display_phone_number": "917460939319",
+                  "phone_number_id": "1227817583742974"
+                },
+                "contacts": [
+                  {
+                    "profile": {
+                      "name": "Virendra"
+                    },
+                    "wa_id": "919129034455",
+                    "user_id": "IN.1171145252747355"
+                  }
+                ],
+                "messages": [
+                  {
+                    "from": "919129034455",
+                    "from_user_id": "IN.1171145252747355",
+                    "id": "wamid.HBgMOTE5MTI5MDM0NDU1FQIAEhggQUMwMzAyNDJGRURCMTU4NUFFMzVCRjlGRUIxQjg4NjIA",
+                    "timestamp": "1783440872",
+                    "text": {
+                      "body": "Hi"
+                    },
+                    "type": "text"
+                  }
+                ]
+              },
+              "field": "messages"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

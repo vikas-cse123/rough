@@ -1,0 +1,54 @@
+{
+  "id": "6c157c73-6d1f-409f-b016-071e26b2fa91",
+  "event": "message.received",
+  "occurred_at": "2026-07-07T16:08:56.913Z",
+  "account_id": "c3bf3ba7-de01-4c9c-a0a8-f6dcba265ff2",
+  "data": {
+    "conversation_id": "187ab4ae-0887-475d-8f6f-d4ef808f260c",
+    "contact_id": "8cd4083e-ce1e-4a26-a696-4999d5be5a13",
+    "whatsapp_message_id": "wamid.HBgMOTE5MzM2MDAyNjUxFQIAEhggQUNFMzVDQTQzQkFDNkJFQTg4RUIyNkQyNzRCM0FCOEQA",
+    "content_type": "text",
+    "text": "ashishsharma1.vercel.app",
+    "raw_payload": {
+      "object": "whatsapp_business_account",
+      "entry": [
+        {
+          "id": "1332147361792917",
+          "changes": [
+            {
+              "value": {
+                "messaging_product": "whatsapp",
+                "metadata": {
+                  "display_phone_number": "917460939319",
+                  "phone_number_id": "1227817583742974"
+                },
+                "contacts": [
+                  {
+                    "profile": {
+                      "name": "Ashish Sharma"
+                    },
+                    "wa_id": "919336002651",
+                    "user_id": "IN.1052523470668025"
+                  }
+                ],
+                "messages": [
+                  {
+                    "from": "919336002651",
+                    "from_user_id": "IN.1052523470668025",
+                    "id": "wamid.HBgMOTE5MzM2MDAyNjUxFQIAEhggQUNFMzVDQTQzQkFDNkJFQTg4RUIyNkQyNzRCM0FCOEQA",
+                    "timestamp": "1783440532",
+                    "text": {
+                      "body": "ashishsharma1.vercel.app"
+                    },
+                    "type": "text"
+                  }
+                ]
+              },
+              "field": "messages"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "6ae9763a-0652-4c6b-9d79-f977757add4a",
+  "event": "message.received",
+  "occurred_at": "2026-07-07T16:05:35.629Z",
+  "account_id": "c3bf3ba7-de01-4c9c-a0a8-f6dcba265ff2",
+  "data": {
+    "conversation_id": "187ab4ae-0887-475d-8f6f-d4ef808f260c",
+    "contact_id": "8cd4083e-ce1e-4a26-a696-4999d5be5a13",
+    "whatsapp_message_id": "wamid.HBgMOTE5MzM2MDAyNjUxFQIAEhggQUMxNjI2NkJDODczQjJCRDJFNDA1Q0FERTQ5RUM3RUIA",
+    "content_type": "interactive",
+    "text": "Lucknow",
+    "raw_payload": {
+      "object": "whatsapp_business_account",
+      "entry": [
+        {
+          "id": "1332147361792917",
+          "changes": [
+            {
+              "value": {
+                "messaging_product": "whatsapp",
+                "metadata": {
+                  "display_phone_number": "917460939319",
+                  "phone_number_id": "1227817583742974"
+                },
+                "contacts": [
+                  {
+                    "profile": {
+                      "name": "Ashish Sharma"
+                    },
+                    "wa_id": "919336002651",
+                    "user_id": "IN.1052523470668025"
+                  }
+                ],
+                "messages": [
+                  {
+                    "context": {
+                      "from": "917460939319",
+                      "id": "wamid.HBgMOTE5MzM2MDAyNjUxFQIAERgSRTFEMDJFNTJCNzJBNkIwMzI2AA=="
+                    },
+                    "from": "919336002651",
+                    "from_user_id": "IN.1052523470668025",
+                    "id": "wamid.HBgMOTE5MzM2MDAyNjUxFQIAEhggQUMxNjI2NkJDODczQjJCRDJFNDA1Q0FERTQ5RUM3RUIA",
+                    "timestamp": "1783440328",
+                    "type": "interactive",
+                    "interactive": {
+                      "type": "button_reply",
+                      "button_reply": {
+                        "id": "yes",
+                        "title": "Lucknow"
+                      }
+                    }
+                  }
+                ]
+              },
+              "field": "messages"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

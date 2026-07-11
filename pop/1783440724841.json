@@ -1,0 +1,54 @@
+{
+  "id": "efb5d9af-a682-45db-b4cd-72c5ad6108ec",
+  "event": "message.received",
+  "occurred_at": "2026-07-07T16:12:04.841Z",
+  "account_id": "c3bf3ba7-de01-4c9c-a0a8-f6dcba265ff2",
+  "data": {
+    "conversation_id": "a6ad14b1-3d02-4cac-95d3-5a28e6a5e006",
+    "contact_id": "ce07eadc-34e8-42b4-acec-ab0a3e228ee0",
+    "whatsapp_message_id": "wamid.HBgMOTE3MDY4Mjc3NzQ1FQIAEhggQUM5NjBDNzgxNTJFOUQzMDE4MjIyNTFDRkUxMDI5NTUA",
+    "content_type": "text",
+    "text": "https://drive.google.com/drive/folders/1Es-pu0JN4ZZvRsdWB5WTZG1mJEh2OOGm",
+    "raw_payload": {
+      "object": "whatsapp_business_account",
+      "entry": [
+        {
+          "id": "1332147361792917",
+          "changes": [
+            {
+              "value": {
+                "messaging_product": "whatsapp",
+                "metadata": {
+                  "display_phone_number": "917460939319",
+                  "phone_number_id": "1227817583742974"
+                },
+                "contacts": [
+                  {
+                    "profile": {
+                      "name": "Ajeet Yaduvanshi"
+                    },
+                    "wa_id": "917068277745",
+                    "user_id": "IN.3185450034989743"
+                  }
+                ],
+                "messages": [
+                  {
+                    "from": "917068277745",
+                    "from_user_id": "IN.3185450034989743",
+                    "id": "wamid.HBgMOTE3MDY4Mjc3NzQ1FQIAEhggQUM5NjBDNzgxNTJFOUQzMDE4MjIyNTFDRkUxMDI5NTUA",
+                    "timestamp": "1783440721",
+                    "text": {
+                      "body": "https://drive.google.com/drive/folders/1Es-pu0JN4ZZvRsdWB5WTZG1mJEh2OOGm"
+                    },
+                    "type": "text"
+                  }
+                ]
+              },
+              "field": "messages"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "entry": [
+    {
+      "id": "918987571212544",
+      "time": 1783263620,
+      "changes": [
+        {
+          "value": {
+            "display_phone_number": "917460939319",
+            "decision": "DEFERRED",
+            "requested_verified_name": "Interscale Studio",
+            "rejection_reason": "NONE"
+          },
+          "field": "phone_number_name_update"
+        }
+      ]
+    }
+  ],
+  "object": "whatsapp_business_account"
+}

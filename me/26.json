@@ -1,0 +1,54 @@
+{
+  "id": "b85130c7-c437-476f-b912-c6f2e6aea00f",
+  "event": "message.received",
+  "occurred_at": "2026-07-07T11:33:09.356Z",
+  "account_id": "c3bf3ba7-de01-4c9c-a0a8-f6dcba265ff2",
+  "data": {
+    "conversation_id": "5d32e20b-2bf8-45c5-bccb-ce7551386afd",
+    "contact_id": "e6240a9b-97ee-4d49-98b1-2982fedfd23c",
+    "whatsapp_message_id": "wamid.HBgMOTE4MDUyMjgyNzg1FQIAEhggQUM3QjUxNTI1MUIxMTU5Q0ZBRDg5QkZFN0Y4NUI0RUEA",
+    "content_type": "text",
+    "text": "Satyam Srivastav",
+    "raw_payload": {
+      "object": "whatsapp_business_account",
+      "entry": [
+        {
+          "id": "1332147361792917",
+          "changes": [
+            {
+              "value": {
+                "messaging_product": "whatsapp",
+                "metadata": {
+                  "display_phone_number": "917460939319",
+                  "phone_number_id": "1227817583742974"
+                },
+                "contacts": [
+                  {
+                    "profile": {
+                      "name": "Sk_srivastav"
+                    },
+                    "wa_id": "918052282785",
+                    "user_id": "IN.2084778412457374"
+                  }
+                ],
+                "messages": [
+                  {
+                    "from": "918052282785",
+                    "from_user_id": "IN.2084778412457374",
+                    "id": "wamid.HBgMOTE4MDUyMjgyNzg1FQIAEhggQUM3QjUxNTI1MUIxMTU5Q0ZBRDg5QkZFN0Y4NUI0RUEA",
+                    "timestamp": "1783423981",
+                    "text": {
+                      "body": "Satyam Srivastav"
+                    },
+                    "type": "text"
+                  }
+                ]
+              },
+              "field": "messages"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

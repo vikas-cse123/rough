@@ -1,0 +1,49 @@
+{
+  "object": "whatsapp_business_account",
+  "entry": [
+    {
+      "id": "918987571212544",
+      "changes": [
+        {
+          "value": {
+            "messaging_product": "whatsapp",
+            "metadata": {
+              "display_phone_number": "917460939319",
+              "phone_number_id": "1248715574983082"
+            },
+            "contacts": [
+              {
+                "profile": {
+                  "name": "Interscale Marketing"
+                },
+                "wa_id": "918737064453",
+                "user_id": "IN.1268157678517671"
+              }
+            ],
+            "messages": [
+              {
+                "context": {
+                  "from": "917460939319",
+                  "id": "wamid.HBgMOTE4NzM3MDY0NDUzFQIAERgSRTgyMTI3NEQ3QzI0RkYyNTE4AA=="
+                },
+                "from": "918737064453",
+                "from_user_id": "IN.1268157678517671",
+                "id": "wamid.HBgMOTE4NzM3MDY0NDUzFQIAEhggQTUyODIyREE1RjI5RDI2Mzk5NzY0MDYyNzdEQ0FGRjIA",
+                "timestamp": "1783264267",
+                "type": "interactive",
+                "interactive": {
+                  "type": "button_reply",
+                  "button_reply": {
+                    "id": "btn_2",
+                    "title": "Other City"
+                  }
+                }
+              }
+            ]
+          },
+          "field": "messages"
+        }
+      ]
+    }
+  ]
+}

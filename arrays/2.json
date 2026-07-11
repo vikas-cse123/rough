@@ -1,0 +1,54 @@
+{
+  "id": "9c8b6a1a-d9b0-46eb-bb42-17023d828a71",
+  "event": "message.received",
+  "occurred_at": "2026-07-05T15:19:55.685Z",
+  "account_id": "c3bf3ba7-de01-4c9c-a0a8-f6dcba265ff2",
+  "data": {
+    "conversation_id": "e7ad8497-0069-4ba1-8ce6-abd2ceaa74d8",
+    "contact_id": "5fbc196e-9ee0-4f76-8350-e729a75a7311",
+    "whatsapp_message_id": "wamid.HBgMOTE4NzM3MDY0NDUzFQIAEhggQTU5MTgyMUYzMkM5QjIzRjlDRDA0NEZGQjRGRDZEQ0MA",
+    "content_type": "text",
+    "text": "Jamun fruit juice and water pump in the world cup final year of the day of the day of the day of the day of the",
+    "raw_payload": {
+      "object": "whatsapp_business_account",
+      "entry": [
+        {
+          "id": "918987571212544",
+          "changes": [
+            {
+              "value": {
+                "messaging_product": "whatsapp",
+                "metadata": {
+                  "display_phone_number": "917460939319",
+                  "phone_number_id": "1248715574983082"
+                },
+                "contacts": [
+                  {
+                    "profile": {
+                      "name": "Interscale Marketing"
+                    },
+                    "wa_id": "918737064453",
+                    "user_id": "IN.1268157678517671"
+                  }
+                ],
+                "messages": [
+                  {
+                    "from": "918737064453",
+                    "from_user_id": "IN.1268157678517671",
+                    "id": "wamid.HBgMOTE4NzM3MDY0NDUzFQIAEhggQTU5MTgyMUYzMkM5QjIzRjlDRDA0NEZGQjRGRDZEQ0MA",
+                    "timestamp": "1783264791",
+                    "text": {
+                      "body": "Jamun fruit juice and water pump in the world cup final year of the day of the day of the day of the day of the"
+                    },
+                    "type": "text"
+                  }
+                ]
+              },
+              "field": "messages"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
